@@ -764,20 +764,20 @@
           </div>
         </div>
 
-        <!-- Project 3: String Sure -->
+        <!-- Project 3: ChessForge -->
         <div
-          class="project-card glass-card rounded-2xl overflow-hidden flex flex-col group cursor-pointer hover:border-emerald-500/60 hover:-translate-y-1.5 transition-all duration-300"
-          data-project="stringsure" data-categories="opensource">
+          class="project-card glass-card rounded-2xl overflow-hidden flex flex-col group cursor-pointer hover:border-amber-500/60 hover:-translate-y-1.5 transition-all duration-300"
+          data-project="chessforge" data-categories="opensource">
           <!-- Card Image Thumbnail -->
           <div class="relative h-52 overflow-hidden bg-slate-950 border-b border-slate-800/80">
-            <img src="assets/images/string_sure.jpg" alt="String Sure Screenshot"
+            <img src="assets/images/chessforge.jpg" alt="ChessForge Screenshot"
               class="project-card-image w-full h-full object-cover">
             <div class="absolute inset-0 bg-gradient-to-t from-[#090d16] via-transparent to-transparent opacity-80">
             </div>
             <div class="absolute top-3 left-3">
               <span
-                class="px-2.5 py-1 rounded-md text-[11px] font-mono font-medium bg-emerald-950/90 text-emerald-300 border border-emerald-700/60 shadow-md">
-                <i class="fa-brands fa-npm mr-1 text-rose-400"></i> Published Package
+                class="px-2.5 py-1 rounded-md text-[11px] font-mono font-medium bg-amber-950/90 text-amber-300 border border-amber-700/60 shadow-md">
+                <i class="fa-solid fa-chess-knight mr-1 text-amber-400"></i> Real-Time Multiplayer
               </span>
             </div>
             <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
@@ -792,28 +792,29 @@
           <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
             <div>
               <div class="flex items-center justify-between">
-                <h3 class="text-xl font-heading font-bold text-white group-hover:text-emerald-300 transition-colors">
-                  String Sure
+                <h3 class="text-xl font-heading font-bold text-white group-hover:text-amber-300 transition-colors">
+                  ChessForge
                 </h3>
               </div>
               <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">
-                Published open-source npm library for high-speed string and email validation. Engineered with zero
-                external dependencies and configurable rule constraints.
+                Real-time multiplayer chess platform with <span class="text-slate-300 font-semibold">server-authoritative
+                  move validation</span>, reconnect-safe clocks, Glicko-2 matchmaking, and client-side <span
+                  class="text-slate-300 font-semibold">Stockfish 19 analysis</span>.
               </p>
 
               <!-- Key bullets -->
               <div class="mt-3.5 space-y-1.5 text-xs text-slate-400 font-mono">
                 <div class="flex items-center gap-2">
                   <i class="fa-solid fa-check text-cyan-400 text-[10px]"></i>
-                  <span>Configurable length & character assertions</span>
+                  <span>Server-authoritative moves, replay & disconnect-safe clocks</span>
                 </div>
                 <div class="flex items-center gap-2">
                   <i class="fa-solid fa-check text-cyan-400 text-[10px]"></i>
-                  <span>Zero dependencies for instant execution</span>
+                  <span>Socket.IO rooms: matchmaking, spectating, rematches, presence</span>
                 </div>
                 <div class="flex items-center gap-2">
                   <i class="fa-solid fa-check text-cyan-400 text-[10px]"></i>
-                  <span>TypeScript-first with strict static type inference</span>
+                  <span>Glicko-2 ratings + Stockfish 19 WASM accuracy analysis</span>
                 </div>
               </div>
             </div>
@@ -824,12 +825,18 @@
                 <span
                   class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-900 text-indigo-300 border border-indigo-900/60">TypeScript</span>
                 <span
-                  class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-900 text-cyan-300 border border-cyan-900/60">Node.js</span>
+                  class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-900 text-cyan-300 border border-cyan-900/60">React</span>
                 <span
-                  class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-900 text-rose-300 border border-rose-900/60">npm</span>
+                  class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-900 text-emerald-300 border border-emerald-900/60">Node.js</span>
                 <span
-                  class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-900 text-emerald-300 border border-emerald-900/60">Open
-                  Source</span>
+                  class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-900 text-amber-300 border border-amber-900/60">Socket.IO</span>
+                <span
+                  class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-900 text-cyan-300 border border-cyan-900/60">PostgreSQL</span>
+                <span
+                  class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-900 text-purple-300 border border-purple-900/60">Prisma</span>
+                <span
+                  class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-900 text-slate-400 border border-slate-800">Stockfish
+                  WASM</span>
               </div>
 
               <!-- Action Links -->
@@ -839,15 +846,15 @@
                   <i class="fa-solid fa-layer-group text-[11px]"></i> Click card for architecture
                 </span>
                 <div class="flex items-center gap-2" onclick="event.stopPropagation()">
-                  <a href="https://github.com/nitin-is-me" target="_blank" rel="noopener noreferrer"
+                  <a href="https://github.com/nitin-is-me/chessforge" target="_blank" rel="noopener noreferrer"
                     class="p-2 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white text-xs border border-slate-700 transition-colors"
                     title="View Repository">
                     <i class="fa-brands fa-github"></i>
                   </a>
-                  <a href="#"
+                  <a href="http://chessforge-k916.onrender.com/" target="_blank" rel="noopener noreferrer"
                     class="p-2 rounded-lg bg-indigo-600/30 hover:bg-indigo-600/60 text-indigo-300 hover:text-white text-xs border border-indigo-500/40 transition-colors"
-                    title="npm Package Link">
-                    <i class="fa-brands fa-npm"></i>
+                    title="Live Demo">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
                   </a>
                 </div>
               </div>
@@ -944,13 +951,23 @@
             </div>
             <div
               class="flex items-center justify-between text-xs font-mono p-2 rounded-lg bg-slate-950/60 border border-slate-800/50">
-              <span class="text-slate-300 font-semibold">Node.js & Express</span>
-              <span class="text-slate-400">APIs & Microservices</span>
+              <span class="text-slate-300 font-semibold">Node.js, Express & Socket.IO</span>
+              <span class="text-slate-400">APIs & Realtime</span>
             </div>
             <div
               class="flex items-center justify-between text-xs font-mono p-2 rounded-lg bg-slate-950/60 border border-slate-800/50">
               <span class="text-slate-300 font-semibold">JPA / Hibernate</span>
               <span class="text-slate-400">ORM & Relations</span>
+            </div>
+            <div
+              class="flex items-center justify-between text-xs font-mono p-2 rounded-lg bg-slate-950/60 border border-slate-800/50">
+              <span class="text-slate-300 font-semibold">Prisma ORM</span>
+              <span class="text-slate-400">Type-safe SQL</span>
+            </div>
+            <div
+              class="flex items-center justify-between text-xs font-mono p-2 rounded-lg bg-slate-950/60 border border-slate-800/50">
+              <span class="text-slate-300 font-semibold">Stockfish WASM</span>
+              <span class="text-slate-400">Client-side Analysis</span>
             </div>
           </div>
         </div>

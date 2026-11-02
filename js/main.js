@@ -143,7 +143,7 @@ Status: <span class="text-emerald-400 font-medium">Available for Software Engine
     skills: `
 <span class="text-cyan-400 font-semibold">> Technical Skillset</span>
 <span class="text-indigo-300">• Languages:</span> Java, TypeScript, JavaScript, SQL, HTML5/CSS3
-<span class="text-indigo-300">• Frameworks:</span> Spring Boot, Node.js, Express.js, React.js, Next.js, JPA/Hibernate
+<span class="text-indigo-300">• Frameworks:</span> Spring Boot, Node.js, Express.js, Socket.IO, React.js, Next.js, JPA/Hibernate, Prisma, Stockfish WASM
 <span class="text-indigo-300">• Databases:</span> PostgreSQL, MySQL, MongoDB, Supabase
 <span class="text-indigo-300">• Cloud & DevOps:</span> AWS (EC2, S3, RDS, Amplify), Docker, GitHub Actions, Vercel, Firebase, Linux
 <span class="text-indigo-300">• Concepts:</span> Microservices, RESTful APIs, Spring Security, BCrypt, RBAC, VAPT Mitigation, Adjacency List Models
@@ -154,8 +154,8 @@ Status: <span class="text-emerald-400 font-medium">Available for Software Engine
     AI-powered publishing engine with client/server AES-256 encryption, Adjacency List nested discussions, full-text search, and isolated admin dashboard.
 <span class="text-amber-300">[2] TeamVault</span> (Java, Spring Boot, JPA/Hibernate, PostgreSQL, Next.js, Docker)
     Collaborative knowledge base with immutable article revisions, visual diff engine, RBAC permission matrix, and automated rollbacks.
-<span class="text-amber-300">[3] String Sure</span> (TypeScript, Node.js, npm)
-    High-performance published npm validation library with configurable string and email rule constraints.
+<span class="text-amber-300">[3] ChessForge</span> (TypeScript, React, Node.js, Express, Socket.IO, PostgreSQL, Prisma, Stockfish WASM)
+    Real-time multiplayer chess with server-authoritative move validation, reconnect-safe clocks, Glicko-2 matchmaking, and client-side Stockfish analysis.
     `,
     experience: `
 <span class="text-emerald-400 font-semibold">> Production Work History</span>
@@ -360,31 +360,31 @@ const projectArchitectures = {
       }
     ]
   },
-  stringsure: {
-    title: 'String Sure',
-    subtitle: 'Lightweight Open-Source TypeScript String & Email Validation Engine',
-    badge: 'Open Source / npm',
-    image: 'assets/images/string_sure.jpg',
-    tags: ['TypeScript', 'Node.js', 'npm package', 'CI/CD', 'Open Source', 'Zero-Dependency'],
-    liveUrl: '#',
-    githubUrl: 'https://github.com/nitin-is-me',
-    summary: 'A published open-source npm library providing zero-dependency, ultra-fast string parsing, email validation, and customizable schema rules for TypeScript/JavaScript runtimes.',
+  chessforge: {
+    title: 'ChessForge',
+    subtitle: 'Real-Time Multiplayer Chess & Analysis Architecture',
+    badge: 'Realtime / Open Source',
+    image: 'assets/images/chessforge.jpg',
+    tags: ['TypeScript', 'React', 'Node.js', 'Express', 'Socket.IO', 'PostgreSQL', 'Prisma', 'Stockfish WASM', 'Glicko-2', 'Docker'],
+    liveUrl: 'http://chessforge-k916.onrender.com/',
+    githubUrl: 'https://github.com/nitin-is-me/chessforge',
+    summary: 'An open-source, real-time multiplayer chess platform where every move is validated and replayed server-side, with server-authoritative clocks that survive disconnects and reconnects.',
     highlights: [
       {
-        title: 'Zero-Dependency & Minimal Footprint',
-        desc: 'Engineered from scratch without external bloat to achieve minimal bundle size (<3KB gzipped) and instant cold-start execution in serverless or edge environments.'
+        title: 'Server-Authoritative Game State & Reconnect-Safe Clocks',
+        desc: 'Validated and replayed every move on the server, keeping authoritative clocks that persist across disconnects and reconnects so games remain fair and tamper-resistant.'
       },
       {
-        title: 'Configurable Constraint Rules Engine',
-        desc: 'Supports chained assertions including character sets, length bounds, custom regex sanitization, and RFC-compliant email structure verification.'
+        title: 'Socket.IO Rooms & Hardened Mutation Surface',
+        desc: 'Built Socket.IO game rooms covering matchmaking, private rooms, rematches, spectators, presence, and consent-based chat, with per-socket and per-account throttling plus origin checks on mutations.'
       },
       {
-        title: 'Strict TypeScript Type Inference',
-        desc: 'Supplies complete typings with inferred return types, reducing runtime type bugs across consuming client applications.'
+        title: 'Glicko-2 Ratings & Stockfish 19 WASM Analysis',
+        desc: 'Engineered Glicko-2 ratings with rating-windowed pools, durable game archives, and client-side Stockfish 19 (WASM) analysis producing per-move accuracy and win-percentage swings.'
       },
       {
-        title: 'Automated npm Release Pipeline',
-        desc: 'Configured automated testing and semantic version publishing through GitHub Actions CI.'
+        title: 'Hardened Auth & Production Deployment',
+        desc: 'Hardened authentication with scrypt hashes, hashed 256-bit session tokens, and single-use email verification/reset flows, then shipped a single-instance Docker/Render deployment with a metrics endpoint and load-test harness.'
       }
     ]
   }
